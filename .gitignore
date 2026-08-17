@@ -1,0 +1,8 @@
+.clasp.json
+.clasprc.json
+node_modules/
+*.log
+.DS_Store
+.env
+data/*.xlsx
+data/*.csv
